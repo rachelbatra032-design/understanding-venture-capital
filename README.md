@@ -26,6 +26,7 @@ A self-study roadmap built on publicly accessible university course materials fr
 | 6 | MIT | [Entrepreneurship course collection](https://ocw.mit.edu/pages/entrepreneurship/) | Further study |
 | 7 | MIT | [Entrepreneurship core courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/) | Further study |
 | 8 | Columbia | [Venture Capital curriculum pathway (PDF)](https://academics.business.columbia.edu/sites/academics/files-efs/imce-uploads/Curriculum%20Pathways/Curriculum%20Pathways%20-%20VC.pdf) | Investment thinking |
+| 8 | Harvard | [VC Pathways Session 2: "Building an Investment Thesis" (video)](https://www.youtube.com/watch?v=DsiDES1JOQc) | Investment thinking |
 
 ---
 
@@ -85,6 +86,11 @@ Browse MIT's core entrepreneurship course list and choose material on new enterp
 A free public curriculum map covering VC foundations, valuation, a venture capital seminar and building an investment thesis. It is an overview of the pathway, not free access to enrolled classes.
 
 🔗 [Open the pathway (PDF)](https://academics.business.columbia.edu/sites/academics/files-efs/imce-uploads/Curriculum%20Pathways/Curriculum%20Pathways%20-%20VC.pdf)
+
+**Also watch: Harvard Business School, VC Pathways Session 2: "Building an Investment Thesis"**
+The second session in the HBS Rock Center series that Week 0 opens. It walks through how to build an investment thesis, which leads straight into your final memo.
+
+🔗 [Watch the video on YouTube](https://www.youtube.com/watch?v=DsiDES1JOQc)
 
 ---
 
