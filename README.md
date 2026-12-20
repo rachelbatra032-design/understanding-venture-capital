@@ -2,7 +2,7 @@
 
 **8 weeks. 8 free VC learning resources.**
 
-A self-study roadmap built on publicly accessible university course materials from **MIT OpenCourseWare** and **Columbia Business School**. The sequence moves from startup fundamentals, to finance, to early-stage capital, to investment thinking.
+A self-study roadmap built on publicly accessible university course materials from **MIT OpenCourseWare**, **Columbia Business School** and **Harvard Business School**. The sequence moves from startup fundamentals, to finance, to early-stage capital, to investment thinking.
 
 > All links were checked on 20 December 2026 and open the official course or resource page.
 
@@ -17,6 +17,7 @@ A self-study roadmap built on publicly accessible university course materials fr
 
 | Week | Source | Resource | Stage |
 |:---:|---|---|---|
+| 0 | Harvard | [VC Pathways Session 1: "Is VC for Me?" (video)](https://www.youtube.com/watch?v=nhM9jctbTm8) | Start here |
 | 1 | MIT | [Nuts and Bolts of New Ventures](https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/) | Startup fundamentals |
 | 2 | MIT | [Entrepreneurial Finance](https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/) | Finance |
 | 3 | MIT | [Early Stage Capital](https://ocw.mit.edu/courses/15-391-early-stage-capital-fall-2010/) | Venture capital |
@@ -27,6 +28,13 @@ A self-study roadmap built on publicly accessible university course materials fr
 | 8 | Columbia | [Venture Capital curriculum pathway (PDF)](https://academics.business.columbia.edu/sites/academics/files-efs/imce-uploads/Curriculum%20Pathways/Curriculum%20Pathways%20-%20VC.pdf) | Investment thinking |
 
 ---
+
+## Start here
+
+### Week 0: Harvard Business School, VC Pathways Session 1: "Is VC for Me?"
+A recorded session from the HBS Rock Center for Entrepreneurship on whether a career in venture capital suits you. Watch it before Week 1 to frame the rest of the roadmap.
+
+🔗 [Watch the video on YouTube](https://www.youtube.com/watch?v=nhM9jctbTm8)
 
 ## Part 1: Building a startup
 
