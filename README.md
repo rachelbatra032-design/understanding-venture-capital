@@ -1,19 +1,19 @@
 # Understanding Venture Capital
 
-**8 weeks. 8 free VC learning resources.**
+**An 8-week course roadmap, plus an 8-month practical skills track.**
 
-A self-study roadmap built on publicly accessible university course materials from **MIT OpenCourseWare**, **Columbia Business School** and **Harvard Business School**. The sequence moves from startup fundamentals, to finance, to early-stage capital, to investment thinking.
+A self-study roadmap built on publicly accessible university course materials from **MIT OpenCourseWare**, **Columbia Business School** and **Harvard Business School**. The sequence moves from startup fundamentals, to finance, to early-stage capital, to investment thinking. A [practical skills track](#practical-skills-track-8-months) then covers financial statements, startup metrics, deals and investment memos.
 
-> All links were checked on 20 December 2026 and open the official course or resource page.
+> All links were last checked in December 2026.
 
 ## How to use this guide
 
-- Spend **one week** on each resource.
+- Spend **one week** on each resource in the 8-week roadmap.
 - Watch the available lectures and read the notes.
 - Complete the assignments where they are provided.
 - Keep a running **investment journal** as you go.
 
-## Roadmap at a glance
+## 8-week roadmap at a glance
 
 | Week | Source | Resource | Stage |
 |:---:|---|---|---|
@@ -94,6 +94,47 @@ The second session in the HBS Rock Center series that Week 0 opens. It walks thr
 
 ---
 
+## Practical skills track: 8 months
+
+The 8-week roadmap gives you the overview. This longer track builds the working skills: reading financial statements, judging startup metrics, understanding deals and writing memos. Follow it after the roadmap or alongside it.
+
+| Months | Focus | What you practise |
+|:---:|---|---|
+| 1–2 | [Financial statements](#months-12-financial-statements) | Reading and building the three statements |
+| 3–4 | [Startup metrics and deals](#months-34-startup-metrics-and-deals) | Unit economics, burn, dilution and returns |
+| 5–8 | [Memos and a sector](#months-58-memos-and-a-sector) | Investment memos, market knowledge and customer interviews |
+
+### Months 1–2: Financial statements
+
+- [Zerodha Varsity: Fundamental Analysis](https://zerodha.com/varsity/module/fundamental-analysis/): free, with Indian examples. Focus on the [balance sheet](https://zerodha.com/varsity/chapter/understanding-balance-sheet-statement-part-1/) and [cash flow](https://zerodha.com/varsity/chapter/cash-flow-statement/) chapters.
+- [Wharton: Financial Accounting](https://www.coursera.org/learn/wharton-accounting) (Coursera): a more structured course. Check the current price and any free or financial aid options.
+- [AccountingCoach: Financial Statements](https://www.accountingcoach.com/financial-statements/explanation): quick explanations when a term confuses you.
+- [Zerodha Varsity: Financial Modelling](https://zerodha.com/varsity/module/financial-modelling/): for building the statements in Excel.
+
+### Months 3–4: Startup metrics and deals
+
+**Metrics**
+
+- [SaaS Metrics 2.0](https://www.forentrepreneurs.com/saas-metrics-2/): churn, customer acquisition cost and payback.
+- [a16z: 16 Startup Metrics](https://a16z.com/16-startup-metrics/): includes the difference between bookings and revenue.
+- [The Burn Multiple](https://sacks.substack.com/p/the-burn-multiple-51a7e43cb200) by David Sacks: a short read on how efficiently a startup spends to grow.
+- [Default Alive or Default Dead?](https://www.paulgraham.com/aord.html) by Paul Graham: a short read on whether a startup can survive on the money it has.
+
+**Deals and returns**
+
+- [Venture Deals course](https://venturedeals.techstars.com/) (Techstars): free, and run in cohorts. Check the site for the next start date.
+- [Cap table tutorial with an Excel example](https://breakingintowallstreet.com/kb/venture-capital/capitalization-table/) (Breaking Into Wall Street): ownership and dilution.
+- [Venture capital method](https://www.hustlefund.vc/post/venture-capital-method-valuation) (Hustle Fund): works backwards from the exit to the entry price.
+
+### Months 5–8: Memos and a sector
+
+- [Bessemer's investment memos](https://www.bvp.com/atlas?type=memo): real memos from a VC firm. Read one a week and note its main argument and biggest risk.
+- [Why Kalaari invested in Peer Robotics](https://kalaari.com/insights-from-the-frontlines/why-we-invested-in-peer-robotics): how an Indian VC firm explains a bet.
+- [Indus Valley Annual Report 2025](https://blume.vc/reports/indus-valley-annual-report-2025) (Blume Ventures): India's economy and startup market.
+- [The Mom Test](https://www.momtestbook.com/) by Rob Fitzpatrick (paid book): how to get honest answers from customers and founders.
+
+---
+
 ## Final project
 
 Write a **2 to 3 page investment memo** on one startup. Cover:
@@ -109,3 +150,5 @@ Write a **2 to 3 page investment memo** on one startup. Cover:
 ## Access note
 
 MIT OpenCourseWare pages offer free learning materials. They are not necessarily instructor-led courses and usually do not come with certificates. The Columbia link is a publicly available VC curriculum map; it does not mean the university's enrolled courses are free. This guide favours resources with free public access and labels the difference clearly.
+
+In the practical skills track, The Mom Test is a paid book and the Wharton course on Coursera may charge a fee.
