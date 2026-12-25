@@ -38,6 +38,7 @@ The plan combines university course materials from **MIT OpenCourseWare**, **Col
 ### Week 0: Is VC for you?
 
 - **Core:** [HBS VC Pathways Session 1: "Is VC for Me?"](https://www.youtube.com/watch?v=nhM9jctbTm8) (video). A session from the HBS Rock Center for Entrepreneurship on whether a career in venture capital suits you.
+- **Extra:** [Breaking into VC](https://breakinto.vc/) by Pietro Invernizzi. A guide to landing a VC job by building a track record first: forming your own investment views, writing memos and helping founders. Come back to it after Week 12.
 
 ## Part 1: Startup basics
 
